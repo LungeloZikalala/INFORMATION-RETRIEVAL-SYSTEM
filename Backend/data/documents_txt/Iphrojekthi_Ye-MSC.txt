@@ -1,0 +1,20 @@
+Iziqu:
+I-MSC (Science Computer) [4CS700]
+
+Izidingo Zokwamukelwa:
+Degreen degree in symbol sekhompyutha, izinhlelo zolwazi, ubunjiniyela besoftware noma iziqu ezifanayo
+Kuncike ekuvunyelweni kweNhloko yoMnyango kanye neBhodi le-Faculty.
+Ukungeniswa kuhlelo lwe-M (Nurmer) Degree umfundi ozobe edlula i-B.
+
+Amaphrojekthi Wokucwaninga Komnyango:
+Abafundi kulindeleke ukuthi babambe iqhaza kumaphrojekthi ocwaningo aqhubekayo oMnyango.
+Njengamanje sikhona ukwenza ucwaningo ekuxhumaneni kwezizinda ze:
+1.Software-Defined Wireless Ad-hoc Netowrks
+2.Cloudlests for mobile Cloud Computing
+
+Ukwakhiwa kwenkomba ye-guiset kwathuthukiswa ngaphambilini eMnyangweni. Ithembela kubuchwepheshe be-web /kwi-Cloud Service kanye namazinga wokunika amandla ukuthunyelwa kolwazi lokuqukethwe kwezinsizakalo ngenkathi kuvikela ukwenza komuntu uqobo kanye nokukhathazeka kobumfihlo kwamaqembu abasebenzisi beselula. Sibone umthengiseli we-guiset ohlola zonke izindawo ze-e-Market njengezindawo ezingaba khona kwezinsizakalo zokukhokha ngakunye.
+Muva nje, besilokhu sibheka ukuqinisekisa ukuthi injini ye-guiset isebenzisa ngokunenzuzo imvelo ye-Mobile computing, evimbela inhlanganisela yezakhiwo. Esikhathini esithile esibi kakhulu yizixazululo ezisuselwa kwidatha, ngakolunye uhlangothi kukhona i-Ad Hoc Mobile Cloud; phakathi kuzoba ngumqondo wamafu. Sifuna ukusebenzisa ubuchwepheshe be-SDN / NFV njengesisekelo sokuhlola izicelo ezincane zedatha kanye namacala okusebenzisa aphephile futhi asebenza kahle e-guiset.
+
+Ukuhlola:
+Ngokubonisana neNhloko yoMnyango I-Degree ingaklonyeliswa yi-dissertation kuphela
+

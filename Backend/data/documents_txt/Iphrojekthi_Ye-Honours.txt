@@ -1,0 +1,35 @@
+Ikhodi yemodyuli:
+I-4hon05
+
+Izidingo Zokwamukelwa:
+I-BSC degree kwisayensi yekhompyutha noma iziqu ezifanayo.
+Ukungeniswa ohlelweni lweDegreen Degree umfundi ozobe edlula amamojula weminyaka yobudala yesihloko esikhulu esiholela ku-Hon Courdig enesilinganiso sokugcina esinama-60% okungenani angama-60%.
+
+Uhla lwemfundo ye Honours:
+Amamojula we-theory
+Abafundi kumele bakhethe amamojula amane we-theory kusuka ohlwini olungezansi:
+• I-4CPS501 - I- Advanced Software and Distributed Computing Techniques
+• I-4CPS504 - Wireless Network With Special focus on ad hoc networks and their simulations
+• I-4CPS505 - Advanced Distributed Database Techniques and security - WS and SOA
+• I-4CPS506 - Software Defined Networking Theory and application
+
+
+Ukukala:
+Iphepha elilodwa, lizobhalwa amahora amathathu(3) ekugcineni kwesemester lapho kuthathwa khona imodyuli.
+UMnyango unganquma ukuba namaphepha amabili, amahora amathathu abhalwe kunoma iyiphi imodyuli ethile.
+
+Iphrojekthi Yocwaningo:
+I-4CPS509 iyiphrojekthi yokucwaninga eyimpoqo.
+Ngaphezu kokuqeda umbiko ocwaningweni, abafundi kumele bethule umhlangano ocwaningweni olwenziwe.
+Izihloko zocwaningo zingakhethwa kusuka ezindaweni ezilandelayo zocwaningo:
+- I-Cloud Computing
+- I-Mobile computing
+- Wireless networks we-Ad-hoc
+- Software-defined Networks and Electronic
+
+Isikhathi sisonke:
+Abafundi besikhathi esigcwele bangaqedela iziqu esikhathini esincane sonyaka owodwa.
+
+Uhlelo lokuhlola kwangaphandle:
+Umhloli wangaphandle ovunyelwe ngaleyo nhloso yiSenethi uzohlola izivivinyo ezibhaliwe kanye nombiko wephrojekthi. Umhloli wangaphandle uzomenywa ukuthi ahlole isethulo sesemina kuphrojekthi ngayinye kwa Honours.
+

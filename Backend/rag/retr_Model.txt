@@ -1,0 +1,28 @@
+
+import json
+import os
+from sentence_transformers import SentenceTransformer
+import faiss
+import numpy as np
+
+class Retriever:
+    def __init__(self,
+                 index_path=None,
+                 documents_path=None,
+                 model_name="sentence-transformers/distiluse-base-multilingual-cased-v2"):
+
+        base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+        self.index_path = index_path or os.path.join(base_dir, 'data', 'index.faiss')
+        self.documents_path = documents_path or os.path.join(base_dir, 'data', 'documents_txt')
+
+        self.model = SentenceTransformer(model_name)
+
+        try:
+            self.index = faiss.read_index(self.index_path)
+            print(f"FAISS index loaded from {self.index_path}")
+        except Exception as e:
+            print(f"Error loading FAISS index: {e}")
+            self.index = None
+
+        self.documents = self._load_documents()

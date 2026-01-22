@@ -1,0 +1,10 @@
+flask
+flask-cors
+transformers
+sentence-transformers
+faiss-cpu
+numpy
+torch
+datasets
+sentencepiece
+protobuf

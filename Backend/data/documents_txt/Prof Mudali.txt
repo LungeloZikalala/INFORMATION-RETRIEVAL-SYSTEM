@@ -1,0 +1,38 @@
+I-Biography:
+USolwazi Mudali unguprofesa ohambisana noMnyango Wezenkolo Yekhompyutha
+E-University of Zululand
+Kusukela ngo-2023. Ngaphambi kwalokhu, waqokwa njengomfundisi omkhulu eMnyangweni kusuka ngo-2017 kuye ku-2022.
+Ubambe i-BSC (Technology Technology), i-BSC Honors (Science Computer), i-MSC (Science Computer) ne-PHD (Scient Science) etholwe ngo-2017. Zonke iziqu zakhe zitholwe e-University of Zululand. UProf Mudali uyilungu le-Institute of Electrical and Electronic Ofnerers (IEEE) kanye neSouth African Institute of Computer Scientists kanye nezobuchwepheshe bolwazi (i-SAICTIT).
+
+Njengamanje izinkulumo:
+Ubunjiniyela besingeniso sesoftware ,Uhlelo lweSystems na-Amanethiwekhi achaziwe wesoftware
+Izifundo kanye nokuqondisa amaphrojekthi wokuthuthukisa isoftware ye-undergraduate software. Ilungelo lobunikazi besikhashana SA litholwe ngo-2015 ngomsebenzi owenziwe nge-2 yakhed abafundi bonyaka ukuvimbela ukushayela okuphazamisekile.  UMudali naye ungumfundisi weCisco Netacad.
+UProf Mudali unesipiliyoni sokulunga kanye nokuqondisa ama-honor kanye nabafundi beMasters. Kusukela ngithola i-PHD yakhe, ubambe iqhaza ekubhekeni kwabafundi be-PHD. Ubambe iqhaza kumaphrojekthi ocwaningo oxhaswe ngaphandle eMnyangweni Wezenkolo Yekhompyutha kusukela ngo-2006 futhi uholele ne-Wireless Mesh Networks Consteres Group eMnyangweni kusukela ngo-2009. Iqembu lakhe likhiqize ama-3 phd veses kanye no-8 msc dissertivation kusukela ekuqaleni kwayo. Iqembu lakhe lokucwaninga lishicilele izindatshana ezingaphezu kwama-40 namaphepha engqungquthela ezitolo ezigunyaziwe.
+Iqembu lokucwaninga aholela njengamanje liphenya izici ze-SDN, i-fog computing ne-IOT. Ucwaningo lwe-SDN lugxile ekushintsheni nasekuziphenduleni kokubekwa kanye nemodeli yokufuduka kusuka kumanethiwekhi webhizinisi lendabuko ku-SDN. Ucwaningo lwe-Fog Computing lugxile ekuhlanganiseni ne-IOT yamacala okusetshenziswa kwemakethe asafufusa. Ucwaningo lwe-IOT lugxile kumasu wokubekwa wesango wamanethiwekhi we-IOT athunyelwa kusetshenziswa iLorawan. Imizamo yocwaningo yamanje yeqembu incike kakhulu ebuchosheni abatholwe emikhakheni yocwaningo lwangaphambilini okukhulunywa ngalo ngezansi.
+Izintshisakalo zakhe zangesikhathi esedlule sezinto zigxile kumanethiwekhi angenantambo we-ad-hoc angenazithelo ezinhlamvu zasemakhaya zokusebenzisa izimo zasemakhaya. Ugxile ikakhulukazi kumanethiwekhi we-mesh angenantambo kanye namanethiwekhi enzwane. Iqembu lokucwaninga aliholela ekusebenzeni kwe-protocol langaphambili laliphenya ngokusebenza kwamandla okusebenza namandla, ukusebenza kwe-protocol esebenza ngokuzenzakalela, ukulungiswa kwamandla kwebanga lokuhlangana, ukulungiswa kwamandla e-Mesh Key. Lokhu kufundwa kamuva kwafakwa endaweni yezempi yamaqhinga lapho kusebenza kahle nokusebenza ngaphansi kwezimo zeselula nazo zazingabhekwa.
+
+Amamojuli wawafundisayo:
+Isingeniso Software Software,
+Uhlelo lweSystems
+Ingxenye engenantambo ye-Mesh Networking yenkambo ehlonishwayo.
+Ubuye abhekele amaphrojekthi wokuthuthukisa isoftware ye-undergraduate software.
+UDkt Mudali naye ungumfundisi weCisco Netacad.
+
+Izimfanelo(iziqu anazo):
+I-PHD, MSC, BSC HONS, BSC (eUNIZULU)
+
+Ama-Honours / Imiklomelo (Faka phakathi ireferensi ye-inthanethi yoDolondo / Umklomelo) :
+Umklomelo we-Innovation for the Patent Filing, University of Zululand Research Awards, 2016
+Umklomelo we-Innovation umklomelo we-Patent Filing, University of Zululand Research Awards, 2015
+Isicelo sokwenza ubunikazi bobunikazi be-SAYOTENT, SmartDrive ukuvimbela ukushayela okuphazamisekile, ngo-2015
+I-Best Paper Award - Indawo Yesithathu, Eningizimu ye-African Telecommunication kanye neNgqungquthela Yezicelo Zenethiwekhi (SATNAC), 2014
+
+Ubuchwepheshe:
+I-Institute of Electrical and Electronics Engineers (ieee)
+I-South African Institute of Computer Scientists kanye Technologists (SAICTIT)
+
+Izithakazelo Zocwaningo:
+UProf Mudali unesipiliyoni sokulunga kanye nokuqondisa ama-honor kanye nabafundi beMasters. Kusukela ngithola i-PHD yakhe, ubambe iqhaza ekubhekeni kwabafundi be-PHD. Ubambe iqhaza kumaphrojekthi ocwaningo oxhaswe ngaphandle eMnyangweni Wezenkolo Yekhompyutha kusukela ngo-2006 futhi uholele namanethiwekhi we-Mesh angenantambo kanye nemibhalo engu-8 ye-PhD kanye namaphepha engqungquthela ezitolo ezigunyaziwe.
+Iqoqo locwaningo eliholayo njengamanje liphenya izici ze-SDN, i-fog computing ne-IOT. Ucwaningo lwe-SDN lugxile ekushintsheni nasekuziphenduleni kokubekwa kanye nemodeli yokufuduka kusuka kumanethiwekhi webhizinisi lendabuko ku-SDN. Ucwaningo lwe-Fog Computing lugxile ekuhlanganiseni ne-IOT yamacala okusetshenziswa kwemakethe asafufusa. Ucwaningo lwe-IOT lugxile kumasu wokubekwa wesango wamanethiwekhi we-IOT athunyelwa kusetshenziswa iLorawan. Imizamo yocwaningo yamanje yeqembu incike kakhulu ebuchosheni abatholwe emikhakheni yocwaningo lwangaphambilini okukhulunywa ngalo ngezansi.
+Izintshisakalo zakhe zangesikhathi esedlule sezinto zigxile kumanethiwekhi angenantambo we-ad-hoc angenazithelo ezinhlamvu zasemakhaya zokusebenzisa izimo zasemakhaya. Ugxile ikakhulukazi kumanethiwekhi we-mesh angenantambo kanye namanethiwekhi enzwane.
+Iqoqo locwaningo liphenye ngaphambili ukusebenza kwe-Protocol kanye nokusebenza kwamandla, ukusebenza kwe-Protocol Performance, ukukhethwa kwamandla okushicilelwa kwama-protocols ezindawo zokuhamba, ukulungiswa kwamandla e-Mesh Keed, ithonya le-Mesh Keyade kusuka kumanethiwekhi weNode ku-Wireless Mesh Networks kumanethiwekhi we-node. Lokhu kufundwa kamuva kwafakwa endaweni yezempi yamaqhinga lapho kusebenza kahle nokusebenza ngaphansi kwezimo zeselula nazo zazingabhekwa.
